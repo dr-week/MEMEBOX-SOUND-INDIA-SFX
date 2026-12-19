@@ -8,6 +8,7 @@ Use this guide when an AI coding agent or developer wants to integrate sounds fr
 - **Primary machine-readable index:** [`catalog.json`](catalog.json) — always read this first instead of scanning the filesystem blindly.
 - **Spreadsheet / tabular index:** [`catalog.csv`](catalog.csv).
 - **Human / LLM browsing index:** [`DATABASE_INDEX.md`](DATABASE_INDEX.md).
+- **Researched placement guide (what to use where):** [`WHERE_TO_USE.md`](WHERE_TO_USE.md) — covers game genres, Reels/Shorts Sound Stack, cooldowns, loudness, and all 244 sound mappings.
 - **Duration split:**
   - `sounds/short/<category>/` — `111` sounds (`≤ 5.0s`). **Use these for real-time gameplay SFX, UI, hits, jumps, deaths, alerts, and reactions.**
   - `sounds/long/<category>/` — `133` sounds (`> 5.0s`). **Use these for cutscenes, victory/outro screens, boss intros, chase loops, or stream redeems.**

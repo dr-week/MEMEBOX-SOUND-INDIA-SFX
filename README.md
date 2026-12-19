@@ -6,6 +6,7 @@ An organized, **AI-ready database of 244 meme sound effects (MP3)** sourced from
 
 | File | Purpose |
 | --- | --- |
+| **[`WHERE_TO_USE.md`](WHERE_TO_USE.md)** | Researched placement playbook & complete **244-sound "what to use where" map** (games, UI, Reels/Shorts, streams, cooldowns & safety flags) |
 | **[`AI_GUIDE.md`](AI_GUIDE.md)** | Instructions for AI agents & developers: event-to-SFX recipes, volume/cooldown rules, and code snippets (JS, Python/Pygame, Godot, Unity) |
 | **[`DATABASE_INDEX.md`](DATABASE_INDEX.md)** | Full Markdown table of all 244 sounds grouped by category and length |
 | **[`catalog.json`](catalog.json)** | Machine-readable JSON database with durations, tags, use cases, energy, language hints, and recommended volumes |
@@ -30,7 +31,8 @@ MEMEBOX-SOUND-INDIA-SFX/
 ├── catalog.csv               # Enriched CSV database
 ├── scripts/
 │   ├── organize_sounds.py    # Sorts MP3s into short/long + categories
-│   └── build_docs_and_db.py  # Enriches metadata & regenerates docs
+│   ├── build_docs_and_db.py
+│   └── build_where_to_use.py  # Enriches metadata & regenerates docs
 └── sounds/
     ├── short/                # <= 5.0 seconds (111 sounds)
     │   ├── alarms_notifications/
